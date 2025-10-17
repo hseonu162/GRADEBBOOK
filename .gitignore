@@ -1,0 +1,4 @@
+*
+!project_root_pkg/
+!project_root_pkg/**
+!.gitignore
